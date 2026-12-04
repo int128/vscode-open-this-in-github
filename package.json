@@ -19,7 +19,7 @@
     "vscode": "^1.100.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@types/node": "26.6.11",
     "@types/vscode": "^1.100.0",
     "@vscode/vsce": "4.1.1",
